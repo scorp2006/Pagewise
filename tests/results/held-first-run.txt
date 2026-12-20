@@ -1,0 +1,109 @@
+# Managerial Accounting  [Principles of Accounting, Volume 2: Managerial Accounting 10, Principles of Accounting, Volume 1: Financial Accounting 1]
+  ok  good  Unit 1: Managerial Accounting                    -> Principles of Accounting, Volume 2: Managerial Accounting | Accounting as a Tool for Managers > 1.2 Distinguish between Financial and Managerial Accounting
+  ok  good  Unit 2: Job Costing                              -> Principles of Accounting, Volume 2: Managerial Accounting | Job Order Costing >  Job Order Costing
+  ok  good  Unit 3: Process Costing                          -> Principles of Accounting, Volume 2: Managerial Accounting | Process Costing >  Process Costing
+  ok  good  Unit 4: Cost Behavior Patterns                   -> Principles of Accounting, Volume 2: Managerial Accounting | Building Blocks of Managerial Accounting > 2.2 Identify and Apply Basic Cost Behavior Patterns
+  ok  good  Unit 5: Cost-Volume-Profit Analysis              -> Principles of Accounting, Volume 2: Managerial Accounting | Cost-Volume-Profit Analysis >  Cost-Volume-Profit Analysis
+  ok  good  Unit 6: Using Differential Analysis to Make Deci -> Principles of Accounting, Volume 2: Managerial Accounting | Short-Term Decision Making > 10.1 Identify Relevant Information for Decision-Making
+  ok  good  Unit 7: Budgets                                  -> Principles of Accounting, Volume 2: Managerial Accounting | Budgeting > 7.1 Describe How and Why Managers Use Budgets
+  ok  good  Unit 8: Variance Analysis                        -> Principles of Accounting, Volume 2: Managerial Accounting | Standard Costs and Variances >  Standard Costs and Variances
+  ok  good  Unit 9: Performance Evaluation                   -> Principles of Accounting, Volume 2: Managerial Accounting | Responsibility Accounting and Decentralization > 9.4 Describe the Effects of Various Decisions on Performance Evaluation of Responsibility Centers
+  ok  good  Unit 10: Statement of Cash Flows                 -> Principles of Accounting, Volume 1: Financial Accounting | Statement of Cash Flows >  Statement of Cash Flows
+ BAD  good  Unit 11: Using Managerial Accounting: Trends and -> Principles of Accounting, Volume 2: Managerial Accounting | Accounting as a Tool for Managers > 1.2 Distinguish between Financial and Managerial Accounting
+
+# Principles of Finance  [Principles of Finance 2e 7]
+  ok  good  Unit 1: Introduction to Finance                  -> Principles of Finance 2e | Introduction to Finance >  Introduction to Finance
+  ok  good  Unit 2: Financial Statements and Financial Analy -> Principles of Finance 2e | Financial Statements >  Financial Statements
+  ok  good  Unit 3: Time Value of Money                      -> Principles of Finance 2e | Time Value of Money I: Single Payment Value > 7.2 Time Value of Money (TVM) Basics
+  ok  good  Unit 4: Stocks, Bonds, and Financial Markets     -> Principles of Finance 2e | Bonds and Bond Valuation > 10.2 Bond Valuation
+  ok  good  Unit 5: Risk, Return, and the CAPM               -> Principles of Finance 2e | How to Think about Investing > 15.1 Risk and Return to an Individual Asset
+ BAD  maybe Unit 6: Capital Budgeting Techniques             -> Principles of Finance 2e | Introduction to Finance > 1.1 What Is Finance?
+MISS  none  Unit 7: Corporate Capital Structure              -> nothing found (nearest Principles of Finance 2e | Accrual Accounting Process > 4.4 When Should a Company Capitalize or Expense an Item? 0.43/0.54)
+ BAD  good  Unit 8: Working Capital Management               -> Principles of Finance 2e | Introduction to Finance > 1.1 What Is Finance?
+
+# Business Law  [Business Law I Essentials 2e 7, Writing Guide with Handbook 1, Foundations of Information Systems 1]
+  ok  good  Unit 1: Nature and Sources of Law                -> Business Law I Essentials 2e | American Law, Legal Reasoning, and the Legal System > 1.2 Sources and Types of Law
+  ok  good  Unit 2: Litigation versus Alternative Dispute Re -> Business Law I Essentials 2e | Disputes and Dispute Settlement > 2.1 Negotiation
+  ok  good  Unit 3: Torts                                    -> Business Law I Essentials 2e | The Tort System >  The Tort System
+  ok  good  Unit 4: Contracts                                -> Business Law I Essentials 2e | Contract Law >  Contract Law
+ BAD  maybe Unit 5: Property Law                             -> Writing Guide with Handbook | Image Analysis: What You See > 17.1 “Reading” Images
+  ok  good  Unit 6: Intellectual Property                    -> Foundations of Information Systems | Ethics, Sustainability, and Social Issues in Information Systems > 12.2 Intellectual Property
+  ok  good  Unit 7: Employment Law                           -> Business Law I Essentials 2e | Employment and Labor Law >  Employment and Labor Law
+  ok  good  Unit 8: Criminal Law and Business                -> Business Law I Essentials 2e | Criminal Liability > 5.1 Common Business Crimes
+  ok  good  Unit 9: Business Organization                    -> Introduction to Business 2e | Forms of Business Ownership > 4.4 Specialized Forms of Business Organization
+ BAD  good  Unit 10: Business Regulation                     -> Business Law I Essentials 2e | American Law, Legal Reasoning, and the Legal System > 1.3 Important Business Laws and Regulations
+
+# Organizational Behavior  [Organizational Behavior 5, Principles of Management 1]
+ BAD  good  Unit 1: Organizations in Business                -> Principles of Management | Entrepreneurship > 7.4 Start Your Own Business
+  ok  maybe Unit 2: Managing Individuals, Personalities, and -> Organizational Behavior | Work Motivation for Performance >  Work Motivation for Performance
+  ok  good  Unit 3: Managing Groups and Teams                -> Organizational Behavior | Understanding and Managing Work Teams > 10.3 Things to Consider When Managing Teams
+  ok  maybe Unit 4: Leadership, Influence, and Leveraging Po -> Organizational Behavior | Leadership >  Leadership
+  ok  good  Unit 5: Conflict Management and Negotiations     -> Organizational Behavior | Conflict and Negotiations > 14.3 Resolving Conflict in Organizations
+  ok  good  Unit 6: Organizational Culture, Diversity, and M -> Organizational Behavior | Organizational Structure and Change > 16.3 Managing Change
+
+# Operations Management  [Introduction to Business 2e 4, Principles of Management 3]
+ BAD  good  Unit 1: Overview of Operations Management        -> Principles of Management | Managing and Performing > 1.1 What Do Managers Do?
+ BAD  good  Unit 2: Operations Strategy                      -> Principles of Management | International Management > 6.6 Strategies for Expanding Globally
+  ok  none  Unit 3: Product Design and Process Selection     -> nothing found (nearest Principles of Management | Organizational Structure and Change > 10.1 Organizational Structures and Design 0.35/0.41)
+  ok  good  Unit 4: Supply Chain Management (SCM)            -> Introduction to Business 2e | Distributing and Promoting Products and Services > 12.4 Using Supply Chain Management to Increase Efficiency and Customer Satisfaction
+  ok  good  Unit 5: Just-In-Time and Lean Systems            -> Introduction to Business 2e | Achieving World-Class Operations Management > 10.6 Looking for a Better Way: Improving Production and Operations
+  ok  none  Unit 6: Capacity Planning and Facility Layout    -> nothing found (nearest Principles of Management | Human Resource Management > 11.6 Talent Development and Succession Planning 0.17/0.17)
+ BAD  good  Unit 7: Work Systems Design                      -> Principles of Management | External and Internal Organizational Environments and Corporate Culture > 4.3 Organizational Designs and Structures
+  ok  good  Unit 8: Inventory                                -> Introduction to Business 2e | Achieving World-Class Operations Management > 10.4 Pulling It Together: Resource Planning
+  ok  good  Unit 9: Quality Management                       -> Introduction to Business 2e | Achieving World-Class Operations Management > 10.6 Looking for a Better Way: Improving Production and Operations
+
+# General Chemistry  [Chemistry 2e 8]
+  ok  good  Unit 1: Matter and Measurements                  -> Chemistry 2e | Essential Ideas > 1.4 Measurements
+  ok  good  Unit 2: The Atom                                 -> Chemistry 2e | Atoms, Molecules, and Ions >  Atoms, Molecules, and Ions
+  ok  good  Unit 3: Bonding                                  -> Chemistry 2e | Chemical Bonding and Molecular Geometry >  Chemical Bonding and Molecular Geometry
+  ok  good  Unit 4: Chemical Formulas and Equations          -> Chemistry 2e | Atoms, Molecules, and Ions > 2.4 Chemical Formulas
+  ok  good  Unit 5: States of Matter                         -> Chemistry 2e | Liquids and Solids > 10.5 The Solid State of Matter
+  ok  good  Unit 6: Thermochemistry and Thermodynamics       -> Chemistry 2e | Thermochemistry >  Thermochemistry
+  ok  good  Unit 7: Acid-Base and Oxidation-Reduction Reacti -> Chemistry 2e | Acid-Base Equilibria >  Acid-Base Equilibria
+  ok  good  Unit 8: Nuclear Chemistry                        -> Chemistry 2e | Nuclear Chemistry >  Nuclear Chemistry
+
+# College Algebra  [College Algebra 2e 10, Intermediate Algebra 2e 1]
+  ok  good  Unit 1: Equations and Inequalities               -> College Algebra 2e | Equations and Inequalities >  Equations and Inequalities
+  ok  good  Unit 2: Introduction to Functions                -> College Algebra 2e | Functions >  Introduction to Functions
+ BAD  good  Unit 3: Algebraic Operations on Functions        -> College Algebra 2e | Prerequisites > 1.1 Real Numbers: Algebra Essentials
+  ok  good  Unit 4: Linear Functions                         -> College Algebra 2e | Linear Functions >  Linear Functions
+  ok  good  Unit 5: Polynomial Functions                     -> College Algebra 2e | Prerequisites > 1.4 Polynomials
+  ok  good  Unit 6: Rational Functions                       -> College Algebra 2e | Polynomial and Rational Functions > 5.6 Rational Functions
+  ok  good  Unit 7: Exponential and Logarithmic Functions    -> College Algebra 2e | Exponential and Logarithmic Functions >  Exponential and Logarithmic Functions
+  ok  good  Unit 8: Exponential and Logarithmic Equations    -> College Algebra 2e | Exponential and Logarithmic Functions > 6.6 Exponential and Logarithmic Equations
+ BAD  good  Unit 9: Systems of Equations and Inequalities    -> College Algebra 2e | Equations and Inequalities >  Equations and Inequalities
+  ok  good  Unit 10: Introduction to Conic Sections          -> College Algebra 2e | Analytic Geometry > 8.5 Conic Sections in Polar Coordinates
+  ok  good  Unit 11: Introduction to Sequences and Series    -> Intermediate Algebra 2e | Sequences, Series and Binomial Theorem >  Sequences, Series and Binomial Theorem
+
+# Introduction to Electromagnetism  [College Physics 2e 7, University Physics Volume 2 1]
+ BAD  maybe Unit 1: Mechanical Vibrations and Waves in Exten -> College Physics 2e | Wave Optics > 27.9 *Extended Topic* Microscopy Enhanced by the Wave Characteristics of Light
+  ok  good  Unit 2: Electrostatics                           -> College Physics 2e | Electric Charge and Electric Field >  Electric Charge and Electric Field
+  ok  maybe Unit 3: Electronic Circuit Theory                -> College Physics 2e | Electromagnetic Induction, AC Circuits, and Electrical Technologies > 23.10 RL Circuits
+  ok  good  Unit 4: Magnetism                                -> College Physics 2e | Magnetism >  Magnetism
+  ok  good  Unit 5: Electromagnetic Induction                -> University Physics Volume 2 | Electromagnetic Induction >  Electromagnetic Induction
+  ok  good  Unit 6: Electromagnetic Waves                    -> College Physics 2e | Electromagnetic Waves >  Electromagnetic Waves
+  ok  good  Unit 7: Optics                                   -> College Physics 2e | Geometric Optics >  Geometric Optics
+  ok  good  Unit 8: Special Relativity                       -> College Physics 2e | Special Relativity >  Special Relativity
+
+# Introduction to Political Science  [Introduction to Political Science 5]
+MISS  none  Unit 1: Foundational Concepts of Politics        -> nothing found (nearest Introduction to Political Science | What Is Politics and What Is Political Science? > 1.1 Defining Politics: Who Gets What, When, Where, How, and Why? 0.44/0.44)
+  ok  good  Unit 2: Participation and Public Opinion         -> Introduction to Political Science | Political Participation and Public Opinion >  Political Participation and Public Opinion
+  ok  good  Unit 3: Ideologies                               -> Introduction to Political Science | Political Ideology >  Political Ideology
+ BAD  good  Unit 4: The State                                -> Introduction to Political Science | What Is Politics and What Is Political Science? > 1.2 Public Policy, Public Interest, and Power
+ BAD  good  Unit 5: Political Institutions                   -> Introduction to Political Science | The Media > 12.1 The Media as a Political Institution: Why Does It Matter?
+  ok  good  Unit 6: International Politics                   -> Introduction to Political Science | International Political Economy >  International Political Economy
+
+# Introduction to Sociology  [Introduction to Sociology 3e 7]
+  ok  good  Unit 1: What is Sociology?                       -> Introduction to Sociology 3e | An Introduction to Sociology > 1.1 What Is Sociology?
+  ok  good  Unit 2: Sociological Research                    -> Introduction to Sociology 3e | Sociological Research >  Sociological Research
+  ok  good  Unit 3: Culture                                  -> Introduction to Sociology 3e | Culture >  Culture
+  ok  good  Unit 4: Socialization, Groups, and Social Contro -> Introduction to Sociology 3e | Socialization >  Socialization
+  ok  good  Unit 5: Social Stratification                    -> Introduction to Sociology 3e | Social Stratification in the United States > 9.1 What Is Social Stratification?
+ BAD  maybe Unit 6: Sociological Institutions                -> Introduction to Sociology 3e | An Introduction to Sociology > 1.1 What Is Sociology?
+  ok  good  Unit 7: Social Change and Social Issues          -> Introduction to Sociology 3e | Social Movements and Social Change >  Social Movements and Social Change
+
+HELD (the score we report is its first run): 84 topics from 10 courses, 27 ms per course
+  title-only keyword search : right 40/84 (48%), wrong 34, missed 10
+  this search               : right 67/84 (80%), wrong 15, missed 2
+  right answer in first 3   : 73/84 (87%)
+  by label                  : good 62/73, maybe 3/7, none 2/4
