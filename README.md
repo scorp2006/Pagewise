@@ -2,7 +2,7 @@
 
 **Paste your syllabus. Get the exact free pages to read for every topic.**
 
-**[Try the live demo](https://scorp2006.github.io/Pagewise/)** or [jump straight to a finished plan](https://scorp2006.github.io/Pagewise/?example=econ).
+**[Try the live demo](https://scorp2006.github.io/Pagewise/)** or [jump straight to a finished plan](https://scorp2006.github.io/Pagewise/?example=econ). **[Watch the 2-minute video](https://youtu.be/DxEFawJwsks)**.
 
 A lecturer sets a textbook you can't afford. Free, peer-reviewed textbooks cover much of the same ground, but nobody tells you which book, which chapter, or which page matches week 6. Pagewise does that.
 
